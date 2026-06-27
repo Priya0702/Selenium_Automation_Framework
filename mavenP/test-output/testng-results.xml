@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-19T12:00:09 IST" name="Default suite" finished-at="2026-04-19T12:00:14 IST" duration-ms="4995">
+    <groups>
+    </groups>
+    <test started-at="2026-04-19T12:00:09 IST" name="Default test" finished-at="2026-04-19T12:00:14 IST" duration-ms="4995">
+      <class name="restAssuredTest.Demo4_DELETE_Request">
+        <test-method signature="deleteEmployeeRecord()[pri:0, instance:restAssuredTest.Demo4_DELETE_Request@3c3d9b6b]" started-at="2026-04-19T12:00:09 IST" name="deleteEmployeeRecord" finished-at="2026-04-19T12:00:14 IST" duration-ms="4912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteEmployeeRecord -->
+      </class> <!-- restAssuredTest.Demo4_DELETE_Request -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

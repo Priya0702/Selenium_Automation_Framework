@@ -1,0 +1,50 @@
+package restAssuredTest;
+
+import org.testng.annotations.Test;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+import org.testng.annotations.BeforeClass;
+import java.util.HashMap;
+import org.testng.annotations.Test;
+
+import io.restassured.RestAssured;
+
+import io.restassured.RestAssured;
+
+public class Demo3_PUTA_Request {
+
+	 public static HashMap map= new HashMap();
+	
+	 String FirstName=RestUtils.getFirstName();
+	 String LastName=RestUtils.getLastName();
+	 String UserName=RestUtils.getUserName();
+	 String Password=RestUtils.getPassword();
+	 
+	 
+	 @BeforeClass
+	public void putData()
+	{
+		map.put("FirstName", FirstName);
+		map.put("LastName", LastName);
+		map.put("UserName", UserName);
+		map.put("Password", Password);
+		
+		RestAssured.baseURI="https://jsonplaceholder.typicode.com";
+        RestAssured.basePath = "/posts/1";
+	}
+	
+	@Test
+	public void testPUT()
+	{
+		given()
+		.contentType("application/json")
+		.body(map)
+		
+		.when()
+		.put()
+		.then()
+			.statusCode(200)
+			.log().all();
+	}
+
+}

@@ -1,0 +1,31 @@
+package restAssuredTest;
+import org.testng.annotations.Test;
+
+import io.restassured.RestAssured;
+import static io.restassured.RestAssured.*;
+
+public class Demo4_DELETE_Request {
+	
+	@Test
+
+	public void deleteEmployeeRecord() {
+		
+		RestAssured.baseURI="https://jsonplaceholder.typicode.com/Post/1";
+		
+		RestAssured.basePath="/delete/3";
+		
+		given()
+		
+		.when()
+		
+		  .delete()
+		  
+		  .then()
+		  .statusCode(200)
+		  
+		  	.statusLine("HTTP/1.1 200 OK");
+		
+		
+}
+
+}

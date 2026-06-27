@@ -1,0 +1,10 @@
+<suite name="AutomationSuite">
+    <test name="LoginTest">
+        <classes>
+            <class name="framework.tests.LoginTests"/>
+        </classes>
+    </test>
+    
+   
+
+</suite>

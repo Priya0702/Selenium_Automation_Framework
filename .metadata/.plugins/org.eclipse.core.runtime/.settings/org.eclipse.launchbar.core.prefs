@@ -1,0 +1,11 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:FirstScript_Test,org.eclipse.launchbar.core.descriptorType.default\:LoginTest,org.eclipse.launchbar.core.descriptorType.default\:LoginTestWithTestNg,org.eclipse.launchbar.core.descriptorType.default\:TestLogins,org.eclipse.launchbar.core.descriptorType.default\:BrowseLaunch,org.eclipse.launchbar.core.descriptorType.default\:SeleniumAutomationFramework,org.eclipse.launchbar.core.descriptorType.default\:BrowserLaunchwithScreenshot,org.eclipse.launchbar.core.descriptorType.default\:Assertion,org.eclipse.launchbar.core.descriptorType.default\:SeleniumAutomationFramework_testng.xml,org.eclipse.launchbar.core.descriptorType.default\:ExcelLoginTest,org.eclipse.launchbar.core.descriptorType.default\:LoginTests,org.eclipse.launchbar.core.descriptorType.default\:Demo2_Post_Request,org.eclipse.launchbar.core.descriptorType.default\:Demo3_PUTA_Request,org.eclipse.launchbar.core.descriptorType.default\:Demo3_PUT_Request,org.eclipse.launchbar.core.descriptorType.default\:Demo1_Get_Request,org.eclipse.launchbar.core.descriptorType.default\:Demo4_DELETE_Request
+eclipse.preferences.version=1
+org.eclipse.launchbar.core.descriptorType.default\:Assertion/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Assertion/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:BrowseLaunch/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:BrowseLaunch/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:FirstScript_Test/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:FirstScript_Test/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local

@@ -1,0 +1,10 @@
+package restAssuredTest;
+
+public class Demo4_DELETE_Request {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

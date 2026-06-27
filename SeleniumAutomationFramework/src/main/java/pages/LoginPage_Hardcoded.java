@@ -1,0 +1,32 @@
+package pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+public class LoginPage_Hardcoded {
+
+    WebDriver driver;
+
+    // constructor
+    public LoginPage_Hardcoded(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    // locators
+    By username = By.id("user-name");
+    By password = By.id("password");
+    By loginBtn = By.id("login-button");
+
+    // actions
+    public void enterUsername(String uname) {
+        driver.findElement(username).sendKeys(uname);
+    }
+
+    public void enterPassword(String pwd) {
+        driver.findElement(password).sendKeys(pwd);
+    }
+
+    public void clickLogin() {
+        driver.findElement(loginBtn).click();
+    }
+}
